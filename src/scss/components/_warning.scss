@@ -1,0 +1,31 @@
+@use '../abstracts/tokens' as t;
+
+.warning {
+    display: flex;
+    gap: t.$space-sm;
+    padding: t.$space-sm t.$space-md;
+    border-radius: t.$radius-md;
+    border-left: 4px solid t.$color-warning;
+    background: #fff7ed;
+    margin-top: t.$space-md;
+
+    &__icon {
+        font-weight: 700;
+        color: t.$color-warning;
+    }
+
+    &__text {
+        color: t.$color-text;
+    }
+
+    // Модификатор: критическое предупреждение
+    &--danger {
+        border-left-color: t.$color-danger;
+        background: #fef2f2;
+    }
+
+    // Модификатор: компактный
+    &--compact {
+        padding: t.$space-unit;
+    }
+}
