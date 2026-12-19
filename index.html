@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Руководство оператора</title>
+    <title>Руководство оператора · Вариант 12</title>
 </head>
 <body>
     <main class="manual">
@@ -14,13 +14,19 @@
 
         <section class="manual__section">
             <h2 class="manual__section-title">1. Подготовка к работе</h2>
-            <p class="manual__text">Перед запуском проверьте питание и целостность кабелей.</p>
-            <pre class="manual__example">npm run dev</pre>
+            <p class="manual__text">
+                Перед запуском проверьте питание, целостность кабелей и наличие заземления.
+            </p>
+            <pre class="manual__example">npm install
+npm run dev</pre>
         </section>
 
         <section class="manual__section manual__section--compact">
             <h2 class="manual__section-title">2. Запуск</h2>
-            <p class="manual__text">Выполните команду запуска и дождитесь инициализации.</p>
+            <p class="manual__text">
+                Выполните команду запуска и дождитесь инициализации станции.
+            </p>
+            <pre class="manual__example">npm run start</pre>
         </section>
 
         <div class="warning">
@@ -28,7 +34,7 @@
             <span class="warning__text">Не отключайте питание во время калибровки.</span>
         </div>
 
-        <div class="warning warning--danger">
+        <div class="warning warning--danger warning--compact">
             <span class="warning__icon">!!</span>
             <span class="warning__text">Аварийный режим: немедленно остановите линию.</span>
         </div>
