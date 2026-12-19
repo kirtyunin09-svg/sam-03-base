@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Руководство оператора</title>
+</head>
+<body>
+    <main class="manual">
+        <header class="manual__header">
+            <h1 class="manual__title manual__title--accent">Руководство оператора</h1>
+            <p class="manual__subtitle">Разделы, предупреждения и примеры</p>
+        </header>
+
+        <section class="manual__section">
+            <h2 class="manual__section-title">1. Подготовка к работе</h2>
+            <p class="manual__text">Перед запуском проверьте питание и целостность кабелей.</p>
+            <pre class="manual__example">npm run dev</pre>
+        </section>
+
+        <section class="manual__section manual__section--compact">
+            <h2 class="manual__section-title">2. Запуск</h2>
+            <p class="manual__text">Выполните команду запуска и дождитесь инициализации.</p>
+        </section>
+
+        <div class="warning">
+            <span class="warning__icon">!</span>
+            <span class="warning__text">Не отключайте питание во время калибровки.</span>
+        </div>
+
+        <div class="warning warning--danger">
+            <span class="warning__icon">!!</span>
+            <span class="warning__text">Аварийный режим: немедленно остановите линию.</span>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
