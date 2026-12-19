@@ -1,0 +1,59 @@
+@use '../abstracts/tokens' as t;
+
+.manual {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: t.$space-lg;
+
+    &__header {
+        margin-bottom: t.$space-lg;
+    }
+
+    &__title {
+        font-size: 1.75rem;
+        color: t.$color-text;
+    }
+
+    &__subtitle {
+        font-size: 1rem;
+        color: t.$color-muted;
+    }
+
+    &__section {
+        background: t.$color-surface;
+        border: 1px solid rgba(0, 0, 0, 0.08);
+        border-radius: t.$radius-md;
+        padding: t.$space-md;
+
+        & + & {
+            margin-top: t.$space-md;
+        }
+    }
+
+    &__section-title {
+        font-size: 1.25rem;
+        color: t.$color-primary;
+    }
+
+    &__text {
+        color: t.$color-text;
+    }
+
+    &__example {
+        background: #eef2ff;
+        border-left: 3px solid t.$color-primary;
+        padding: t.$space-sm t.$space-md;
+        font-size: 0.875rem;
+        overflow-x: auto;
+    }
+
+    // Модификатор размера раздела
+    &__section--compact {
+        padding: t.$space-sm;
+    }
+
+    // Модификатор заголовка
+    &__title--accent {
+        color: t.$color-primary;
+    }
+}
